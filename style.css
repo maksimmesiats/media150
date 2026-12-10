@@ -14,3 +14,85 @@
     max-width: 100%;
   
  }
+ 
+ .fit-screen-img {
+    display: block;
+    max-width: 100%;
+    max-height: 80vh;
+    width: auto;
+    height: auto;
+    margin: 20px auto;
+}
+.reading ol,
+.homework ol {
+    list-style-type: none;
+    padding-left: 0;
+    
+}
+
+a,
+a:visited,
+a:hover,
+a:active {
+    color: #ff0000;
+    text-decoration: none;
+}
+
+.reading-text {
+    max-width: 680px;
+    margin: 32px auto;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.reading-text p {
+    margin: 0 0 20px 0;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 16px;
+}
+
+.reading,
+.homework {
+    max-width: 650px;
+    margin: 30px auto 0 auto;
+    padding: 20px 24px;
+    border: 1px solid #444444;
+    text-align: center;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    color: #ff0000;
+}
+
+.photo-hover {
+    position: relative;
+    width: 200px;
+    margin: 24px auto;
+    overflow: hidden;
+}
+
+.photo-hover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+.photo-hover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 0, 0, 0.45);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+}
+
+.photo-hover:hover::after {
+    opacity: 1;
+}
