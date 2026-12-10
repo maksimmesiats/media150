@@ -81,18 +81,9 @@ h1, h2, h3, h4, h5, h6 {
     width: 100%;
     height: auto;
     margin: 0;
+    transition: filter 0.25s ease;
 }
 
-.photo-hover::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-color: rgba(255, 0, 0, 0.45);
-    opacity: 0;
-    transition: opacity 0.25s ease;
-    pointer-events: none;
-}
-
-.photo-hover:hover::after {
-    opacity: 1;
+.photo-hover:hover img {
+    filter: invert(1);
 }
